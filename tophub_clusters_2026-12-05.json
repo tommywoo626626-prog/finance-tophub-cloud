@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-05",
+  "period": "下午",
+  "platforms": [
+    "华尔街见闻",
+    "集思录",
+    "21财经",
+    "新浪财经",
+    "股吧",
+    "第一财经",
+    "格隆汇",
+    "雪球"
+  ],
+  "total_topics": 187,
+  "clusters": [
+    {
+      "cluster_id": 88,
+      "representative_title": "再爆大雷  英伟达跳水 晚间重大消息",
+      "cover_count": 4,
+      "platforms": [
+        "华尔街见闻",
+        "新浪财经",
+        "格隆汇",
+        "股吧"
+      ],
+      "score": 395.0,
+      "total_mentions": 5,
+      "avg_rank": 5.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
+          "url": "https://wallstreetcn.com/articles/3787396",
+          "rank": 2,
+          "heat": "23.8万"
+        },
+        {
+          "platform": "新浪财经",
+          "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
+          "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavuna6359676.shtml",
+          "rank": 7,
+          "heat": "8,414"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "英伟达推迟提交10-Q季度报告，股价大跌超9%",
+          "url": "https://www.gelonghui.com/p/7663352",
+          "rank": 10,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "再爆大雷  英伟达跳水 晚间重大消息",
+          "url": "http://caifuhao.eastmoney.com/news/20261205081504787069600",
+          "rank": 1,
+          "heat": "9900"
+        }
+      ],
+      "all_titles": [
+        "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
+        "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
+        "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
+        "英伟达推迟提交10-Q季度报告，股价大跌超9%",
+        "再爆大雷  英伟达跳水 晚间重大消息"
+      ]
+    },
+    {
+      "cluster_id": 159,
+      "representative_title": "重要指数调整！兆易创新等被剔除 此次调整将于12月18日收盘后生效",
+      "cover_count": 4,
+      "platforms": [
+        "华尔街见闻",
+        "新浪财经",
+        "股吧",
+        "雪球"
+      ],
+      "score": 380.5,
+      "total_mentions": 5,
+      "avg_rank": 19.5,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
+          "url": "https://wallstreetcn.com/articles/3787411",
+          "rank": 9,
+          "heat": "5.0万"
+        },
+        {
+          "platform": "新浪财经",
+          "title": "重要指数调整！兆易创新等被剔除 此次调整将于12月18日收盘后生效",
+          "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-03/doc-inkauxhr2340301.shtml",
+          "rank": 3,
+          "heat": "15,151"
+        },
+        {
+          "platform": "股吧",
+          "title": "8只境外指数估值表（2026/12/5）",
+          "url": "http://caifuhao.eastmoney.com/news/20261205064929846175830",
+          "rank": 49,
+          "heat": "71"
+        },
+        {
+          "platform": "雪球",
+          "title": "红利低波100指数2026年样本调整方案分析",
+          "url": "http://www.xueqiu.com/6828304753/419628579",
+          "rank": 17,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "红利低波100指数2026年样本调整方案分析",
+        "华尔街见闻早餐FM-Radio | 2026年12月5日",
+        "重要指数调整！兆易创新等被剔除 此次调整将于12月18日收盘后生效",
+        "操盘必读：影响股市利好或利空消息_2026年12月3日_财经新闻",
+        "8只境外指数估值表（2026/12/5）"
+      ]
+    },
+    {
+      "cluster_id": 166,
+      "representative_title": "下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点",
+      "cover_count": 3,
+      "platforms": [
+        "21财经",
+        "股吧",
+        "集思录"
+      ],
+      "score": 288.6666666666667,
+      "total_mentions": 3,
+      "avg_rank": 11.3,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点",
+          "url": "https://m.21jingji.com/article/20261205/herald/4fec3bf983e557952020f2f50fc82058.html",
+          "rank": 5,
+          "heat": "金融"
+        },
+        {
+          "platform": "股吧",
+          "title": "收评：美股23小时交易致使市场选择了预期中的“第一种走势”！",
+          "url": "http://caifuhao.eastmoney.com/news/20261204210413425436510",
+          "rank": 23,
+          "heat": "6413"
+        },
+        {
+          "platform": "集思录",
+          "title": "美股进入23小时交易制，对我们有什么影响啊？",
+          "url": "https://www.jisilu.cn/question/527546",
+          "rank": 6,
+          "heat": "43"
+        }
+      ],
+      "all_titles": [
+        "下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点",
+        "收评：美股23小时交易致使市场选择了预期中的“第一种走势”！",
+        "美股进入23小时交易制，对我们有什么影响啊？"
+      ]
+    },
+    {
+      "cluster_id": 129,
+      "representative_title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
+      "cover_count": 3,
+      "platforms": [
+        "21财经",
+        "华尔街见闻",
+        "股吧"
+      ],
+      "score": 286.6666666666667,
+      "total_mentions": 5,
+      "avg_rank": 13.3,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "美联储加息，突传大消息！",
+          "url": "https://m.21jingji.com/article/20261205/herald/9f66237481f8511c413042d4f744676c.html",
+          "rank": 18,
+          "heat": "全球"
+        },
+        {
+          "platform": "华尔街见闻",
+          "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
+          "url": "https://wallstreetcn.com/articles/3787395",
+          "rank": 3,
+          "heat": "19.1万"
+        },
+        {
+          "platform": "股吧",
+          "title": "美国非农爆冷，对A股有何影响？",
+          "url": "http://caifuhao.eastmoney.com/news/20261205135747384731970",
+          "rank": 19,
+          "heat": "157"
+        }
+      ],
+      "all_titles": [
+        "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
+        "非农负增长未改下周加息预判、市场不再预期50基点加息！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
+        "美联储加息，突传大消息！",
+        "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
+        "美国非农爆冷，对A股有何影响？"
+      ]
+    },
+    {
+      "cluster_id": 118,
+      "representative_title": "国产GPU机遇再次来袭，这次谁能真正跑赢？",
+      "cover_count": 2,
+      "platforms": [
+        "股吧",
+        "雪球"
+      ],
+      "score": 195.5,
+      "total_mentions": 2,
+      "avg_rank": 4.5,
+      "sources": [
+        {
+          "platform": "股吧",
+          "title": "黄仁勋“隔空带货”国产GPU，摩尔线程接得住这波红利吗？",
+          "url": "http://caifuhao.eastmoney.com/news/20261205120429251158300",
+          "rank": 8,
+          "heat": "2.1万"
+        },
+        {
+          "platform": "雪球",
+          "title": "国产GPU机遇再次来袭，这次谁能真正跑赢？",
+          "url": "http://www.xueqiu.com/6150575800/419956220",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "国产GPU机遇再次来袭，这次谁能真正跑赢？",
+        "黄仁勋“隔空带货”国产GPU，摩尔线程接得住这波红利吗？"
+      ]
+    },
+    {
+      "cluster_id": 124,
+      "representative_title": "昇腾950集群出海，DeepSeek推理代码加持，改写全球算力格局 ！",
+      "cover_count": 2,
+      "platforms": [
+        "新浪财经",
+        "股吧"
+      ],
+      "score": 193.0,
+      "total_mentions": 3,
+      "avg_rank": 7.0,
+      "sources": [
+        {
+          "platform": "新浪财经",
+          "title": "DeepSeek开源国产算力推理代码为什么重要？",
+          "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkauxhr2314811.shtml",
+          "rank": 9,
+          "heat": "7,520"
+        },
+        {
+          "platform": "股吧",
+          "title": "昇腾950集群出海，DeepSeek推理代码加持，改写全球算力格局 ！",
+          "url": "http://caifuhao.eastmoney.com/news/20261205072730970287720",
+          "rank": 5,
+          "heat": "3473"
+        }
+      ],
+      "all_titles": [
+        "DeepSeek开源国产算力推理代码为什么重要？",
+        "昇腾950集群出海，DeepSeek推理代码加持，改写全球算力格局 ！",
+        "华为昇腾，国产算力之光"
+      ]
+    },
+    {
+      "cluster_id": 126,
+      "representative_title": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "股吧"
+      ],
+      "score": 190.5,
+      "total_mentions": 2,
+      "avg_rank": 9.5,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
+          "url": "https://wallstreetcn.com/articles/3787430",
+          "rank": 3,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "国产半导体设备，还差哪些细分赛道？",
+          "url": "http://caifuhao.eastmoney.com/news/20261205110645754550650",
+          "rank": 16,
+          "heat": "215"
+        }
+      ],
+      "all_titles": [
+        "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
+        "国产半导体设备，还差哪些细分赛道？"
+      ]
+    },
+    {
+      "cluster_id": 123,
+      "representative_title": "流量快，翻车更快？《后会友期》品牌营销众生相全复盘",
+      "cover_count": 2,
+      "platforms": [
+        "第一财经",
+        "股吧"
+      ],
+      "score": 189.5,
+      "total_mentions": 2,
+      "avg_rank": 10.5,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "流量快，翻车更快？《后会友期》品牌营销众生相全复盘",
+          "url": "https://cbndata.com/information/296085",
+          "rank": 8,
+          "heat": "剁椒Spicy"
+        },
+        {
+          "platform": "股吧",
+          "title": "小鹏、理想创新高，完成率却集体翻车！前11月新势力销量榜复盘",
+          "url": "http://caifuhao.eastmoney.com/news/20261205162221421835810",
+          "rank": 13,
+          "heat": "78"
+        }
+      ],
+      "all_titles": [
+        "流量快，翻车更快？《后会友期》品牌营销众生相全复盘",
+        "小鹏、理想创新高，完成率却集体翻车！前11月新势力销量榜复盘"
+      ]
+    },
+    {
+      "cluster_id": 128,
+      "representative_title": "大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "股吧"
+      ],
+      "score": 189.0,
+      "total_mentions": 2,
+      "avg_rank": 11.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点",
+          "url": "https://wallstreetcn.com/articles/3787429",
+          "rank": 4,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "2027 年机器人，复制“比亚迪 + 宁德时代”的结构：",
+          "url": "http://caifuhao.eastmoney.com/news/20261204220940110129300",
+          "rank": 18,
+          "heat": "245"
+        }
+      ],
+      "all_titles": [
+        "大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点",
+        "2027 年机器人，复制“比亚迪 + 宁德时代”的结构："
+      ]
+    },
+    {
+      "cluster_id": 172,
+      "representative_title": "直播丨2026上海全球资产管理论坛",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "第一财经"
+      ],
+      "score": 188.5,
+      "total_mentions": 2,
+      "avg_rank": 11.5,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "精彩回顾|南方财经论坛2026年会主论坛圆满举办",
+          "url": "https://m.21jingji.com/article/20261205/herald/1a1df3796ac3295eb7f58eb74b13f4be.html",
+          "rank": 17,
+          "heat": ""
+        },
+        {
+          "platform": "第一财经",
+          "title": "直播丨2026上海全球资产管理论坛",
+          "url": "https://www.yicai.com/live/103427339.html",
+          "rank": 6,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "精彩回顾|南方财经论坛2026年会主论坛圆满举办",
+        "直播丨2026上海全球资产管理论坛"
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "representative_title": "平安产险龙泉：让创新更有底气、成长更有保障、出海更有信心",
+      "cover_count": 1,
+      "platforms": [
+        "第一财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "平安产险龙泉：让创新更有底气、成长更有保障、出海更有信心",
+          "url": "https://www.yicai.com/news/103466940.html",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "平安产险龙泉：让创新更有底气、成长更有保障、出海更有信心"
+      ]
+    },
+    {
+      "cluster_id": 30,
+      "representative_title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
+      "cover_count": 1,
+      "platforms": [
+        "华尔街见闻"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
+          "url": "https://wallstreetcn.com/articles/3787343",
+          "rank": 1,
+          "heat": "28.0万"
+        }
+      ],
+      "all_titles": [
+        "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口"
+      ]
+    },
+    {
+      "cluster_id": 40,
+      "representative_title": "新央企来了 中国特种化工集团组建 “落子”两家A股公司",
+      "cover_count": 1,
+      "platforms": [
+        "新浪财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "新浪财经",
+          "title": "新央企来了 中国特种化工集团组建 “落子”两家A股公司",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-03/doc-inkausyx0646617.shtml",
+          "rank": 1,
+          "heat": "25,922"
+        }
+      ],
+      "all_titles": [
+        "新央企来了 中国特种化工集团组建 “落子”两家A股公司"
+      ]
+    },
+    {
+      "cluster_id": 50,
+      "representative_title": "金饰克价连涨3日，重回1130元",
+      "cover_count": 1,
+      "platforms": [
+        "21财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "金饰克价连涨3日，重回1130元",
+          "url": "https://m.21jingji.com/article/20261205/herald/7c840f42413c58fbd403851b8a68b6fd.html",
+          "rank": 1,
+          "heat": "投资"
+        }
+      ],
+      "all_titles": [
+        "金饰克价连涨3日，重回1130元"
+      ]
+    },
+    {
+      "cluster_id": 70,
+      "representative_title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
+      "cover_count": 1,
+      "platforms": [
+        "华尔街见闻"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
+          "url": "https://wallstreetcn.com/articles/3787432",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市"
+      ]
+    }
+  ]
+}
