@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>今日财经热搜TOP10 | 2026-12-12</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --card-bg: #161b22;
+    --card-border: #30363d;
+    --accent: #f0883e;
+    --accent2: #58a6ff;
+    --accent3: #f778ba;
+    --text: #c9d1d9;
+    --text-bright: #f0f6fc;
+    --text-muted: #8b949e;
+    --green: #3fb950;
+    --red: #f85149;
+    --tag-bg: #1f2937;
+    --summary-bg: #1c1208;
+    --summary-border: #f0883e;
+    --btn-bg: #238636;
+    --btn-hover: #2ea043;
+    --btn-text: #f0f6fc;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    line-height: 1.7;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  h1 {
+    color: var(--text-bright);
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 8px;
+    padding: 20px 0;
+  }
+  .date {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9em;
+    margin-bottom: 24px;
+  }
+  .summary-card {
+    background: var(--summary-bg);
+    border: 2px solid var(--summary-border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+  .summary-card h2 {
+    color: var(--accent);
+    font-size: 1.3em;
+    margin-bottom: 16px;
+  }
+  .summary-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .summary-table th {
+    color: var(--accent);
+    text-align: left;
+    padding: 8px 12px;
+    font-size: 0.85em;
+    width: 110px;
+    border-bottom: 1px solid var(--card-border);
+    vertical-align: top;
+  }
+  .summary-table td {
+    padding: 8px 12px;
+    color: var(--text);
+    font-size: 0.9em;
+    border-bottom: 1px solid var(--card-border);
+  }
+  .topic-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.2s;
+  }
+  .topic-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+  .topic-rank {
+    display: inline-block;
+    font-size: 1.8em;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+  .topic-title {
+    font-size: 1.4em;
+    color: var(--text-bright);
+    display: inline;
+    vertical-align: middle;
+  }
+  .topic-meta {
+    color: var(--accent);
+    font-size: 0.9em;
+    margin: 8px 0 16px 0;
+    padding-left: 40px;
+  }
+  .platform-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+  }
+  .platform-table th {
+    color: var(--accent);
+    text-align: left;
+    padding: 6px 10px;
+    font-size: 0.8em;
+    border-bottom: 1px solid var(--card-border);
+    width: 100px;
+  }
+  .platform-table td {
+    padding: 6px 10px;
+    color: var(--text);
+    font-size: 0.85em;
+    border-bottom: 1px solid rgba(48,54,61,0.5);
+  }
+  .platform-table td a {
+    color: var(--accent2);
+    text-decoration: none;
+    font-size: 0.85em;
+  }
+  .platform-table td a:hover {
+    text-decoration: underline;
+  }
+  .insight {
+    background: rgba(240,136,62,0.1);
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 6px;
+  }
+  .insight-label {
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 0.9em;
+  }
+  .insight-text {
+    color: var(--text);
+    font-size: 0.9em;
+    margin-top: 4px;
+  }
+  .angle {
+    background: rgba(88,166,255,0.08);
+    border-left: 3px solid var(--accent2);
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 6px;
+  }
+  .angle-label {
+    color: var(--accent2);
+    font-weight: bold;
+    font-size: 0.9em;
+  }
+  .angle-item {
+    color: var(--text);
+    font-size: 0.85em;
+    margin: 10px 0;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(48,54,61,0.4);
+  }
+  .angle-item:last-child {
+    border-bottom: none;
+  }
+  .angle-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .angle-item .num {
+    color: var(--accent2);
+    font-weight: bold;
+    min-width: 20px;
+    font-size: 1.1em;
+  }
+  .angle-cat {
+    display: inline-block;
+    background: rgba(88,166,255,0.15);
+    color: var(--accent2);
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    font-weight: 600;
+    white-space: nowrap;
+    border: 1px solid rgba(88,166,255,0.3);
+  }
+  .angle-title {
+    color: var(--text-bright);
+    font-weight: bold;
+    font-size: 0.95em;
+    flex: 1;
+    min-width: 200px;
+  }
+  .btn-prompt {
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    border: none;
+    padding: 4px 10px;
+    font-size: 0.75em;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  .btn-prompt:hover {
+    background: var(--btn-hover);
+  }
+  .conclusion {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 30px 0;
+  }
+  .conclusion h2 {
+    color: var(--accent);
+    font-size: 1.2em;
+    margin-bottom: 12px;
+  }
+  .conclusion p {
+    color: var(--text);
+    font-size: 0.95em;
+    margin-bottom: 10px;
+  }
+  .conclusion ul {
+    color: var(--text);
+    font-size: 0.95em;
+    padding-left: 20px;
+  }
+  .conclusion li {
+    margin-bottom: 6px;
+  }
+  .tag {
+    background: var(--tag-bg);
+    color: var(--accent);
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    margin-right: 4px;
+  }
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+  .modal-overlay.active {
+    display: flex;
+  }
+  .modal-content {
+    background: var(--card-bg);
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+  .modal-content h3 {
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  .modal-content pre {
+    background: var(--bg);
+    padding: 12px;
+    border-radius: 6px;
+    color: var(--text);
+    font-size: 0.85em;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    line-height: 1.6;
+  }
+  .modal-close {
+    background: var(--accent);
+    color: var(--text-bright);
+    border: none;
+    padding: 6px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 12px;
+  }
+  .copy-hint {
+    color: var(--green);
+    font-size: 0.85em;
+    margin-top: 8px;
+  }
+  .generated-note {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.8em;
+    margin-top: 30px;
+    padding: 10px;
+    border-top: 1px solid var(--card-border);
+  }
+  @media (max-width: 600px) {
+    body { padding: 12px; }
+    h1 { font-size: 1.4em; }
+    .topic-title { font-size: 1.1em; }
+    .platform-table { font-size: 0.8em; }
+    .angle-row { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<h1>🔥 今日财经热搜 TOP 10</h1>
+<div class="date">2026-12-12 上午 · GitHub Actions 云端自动生成 · 全平台跨覆盖合并排名</div>
+
+<div class="summary-card">
+  <h2>🎯 报告摘要</h2>
+  <table class="summary-table">
+    <tr><th>市场情绪</th><td>😱 极度恐慌｜负面事件密集，市场避险情绪浓重</td></tr>
+    <tr><th>核心叙事</th><td>外盘科技｜鹰派美联储叠加算力债务危机！美股指重挫3；财经热点｜中央经济工作会议五大看点权威解读；财经热点｜华尔街见闻早餐FM-Radio | 20</td></tr>
+    <tr><th>最高覆盖话题</th><td>「鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，」覆盖 6 个平台</td></tr>
+    <tr><th>新增热点</th><td>🔥鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达｜🔥中央经济工作会议五大看点权威解读｜🔥华尔街见闻早餐FM-Radio | 2026年12</td></tr>
+    <tr><th>市场异象</th><td>涨跌互现，市场分化明显；需关注量价关系和板块轮动是否健康</td></tr>
+    <tr><th>明日焦点</th><td>利率决议后续市场消化情况；政策面跟进措施；重点个股和板块的持续性</td></tr>
+  </table>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">🥇</div>
+  <span class="topic-title">鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 6 个平台</span>
+    华尔街见闻、新浪财经、格隆汇、第一财经、股吧、雪球
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>华尔街见闻</td><td><a href="https://wallstreetcn.com/articles/3787760" target="_blank" rel="noopener">鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</a></td></tr>
+<tr><td>新浪财经</td><td><a href="https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml" target="_blank" rel="noopener">重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系</a></td></tr>
+<tr><td>格隆汇</td><td><a href="https://www.gelonghui.com/p/7727303" target="_blank" rel="noopener">早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！</a></td></tr>
+<tr><td>第一财经</td><td><a href="https://www.yicai.com/news/103475670.html" target="_blank" rel="noopener">特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点</a></td></tr>
+<tr><td>股吧</td><td><a href="http://caifuhao.eastmoney.com/news/20261211205515410941750" target="_blank" rel="noopener">估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？</a></td></tr>
+<tr><td>雪球</td><td><a href="http://www.xueqiu.com/1438190065/420488027" target="_blank" rel="noopener">随想407 美联储二次加息尘埃落定</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+        <span class="angle-title">美股投资者：科技巨头财报季，AI叙事能否继续支撑估值</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌&#10;核心角度：美股投资者：科技巨头财报季，AI叙事能否继续支撑估值&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌：https://wallstreetcn.com/articles/3787760&#10;- 新浪财经｜重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系：https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml&#10;- 格隆汇｜早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！：https://www.gelonghui.com/p/7727303&#10;- 第一财经｜特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点：https://www.yicai.com/news/103475670.html&#10;- 股吧｜估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？：http://caifuhao.eastmoney.com/news/20261211205515410941750&#10;- 雪球｜随想407 美联储二次加息尘埃落定：http://www.xueqiu.com/1438190065/420488027&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+        <span class="angle-title">A股映射：美股科技股的涨跌如何影响A股AI和半导体板块</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌&#10;核心角度：A股映射：美股科技股的涨跌如何影响A股AI和半导体板块&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌：https://wallstreetcn.com/articles/3787760&#10;- 新浪财经｜重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系：https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml&#10;- 格隆汇｜早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！：https://www.gelonghui.com/p/7727303&#10;- 第一财经｜特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点：https://www.yicai.com/news/103475670.html&#10;- 股吧｜估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？：http://caifuhao.eastmoney.com/news/20261211205515410941750&#10;- 雪球｜随想407 美联储二次加息尘埃落定：http://www.xueqiu.com/1438190065/420488027&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">产业链视角</span>
+        <span class="angle-title">从芯片到应用，AI产业链哪个环节最受益</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌&#10;核心角度：产业链视角：从芯片到应用，AI产业链哪个环节最受益&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌：https://wallstreetcn.com/articles/3787760&#10;- 新浪财经｜重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系：https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml&#10;- 格隆汇｜早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！：https://www.gelonghui.com/p/7727303&#10;- 第一财经｜特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点：https://www.yicai.com/news/103475670.html&#10;- 股吧｜估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？：http://caifuhao.eastmoney.com/news/20261211205515410941750&#10;- 雪球｜随想407 美联储二次加息尘埃落定：http://www.xueqiu.com/1438190065/420488027&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">科技巨头即便超预期也可能是“利好出尽”</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌&#10;核心角度：反常识观点：科技巨头即便超预期也可能是“利好出尽”&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌：https://wallstreetcn.com/articles/3787760&#10;- 新浪财经｜重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系：https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml&#10;- 格隆汇｜早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！：https://www.gelonghui.com/p/7727303&#10;- 第一财经｜特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点：https://www.yicai.com/news/103475670.html&#10;- 股吧｜估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？：http://caifuhao.eastmoney.com/news/20261211205515410941750&#10;- 雪球｜随想407 美联储二次加息尘埃落定：http://www.xueqiu.com/1438190065/420488027&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+        <span class="angle-title">全球资金流向：美股科技调整是否导致资金向新兴市场回流</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌&#10;核心角度：全球资金流向：美股科技调整是否导致资金向新兴市场回流&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌：https://wallstreetcn.com/articles/3787760&#10;- 新浪财经｜重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系：https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml&#10;- 格隆汇｜早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！：https://www.gelonghui.com/p/7727303&#10;- 第一财经｜特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点：https://www.yicai.com/news/103475670.html&#10;- 股吧｜估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？：http://caifuhao.eastmoney.com/news/20261211205515410941750&#10;- 雪球｜随想407 美联储二次加息尘埃落定：http://www.xueqiu.com/1438190065/420488027&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">🥈</div>
+  <span class="topic-title">中央经济工作会议五大看点权威解读</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 4 个平台</span>
+    21财经、新浪财经、格隆汇、第一财经
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>21财经</td><td><a href="https://m.21jingji.com/article/20261211/herald/c444128e75608b512d35950b325cb6b0.html" target="_blank" rel="noopener">券商首席解读新鲜出炉！循着中央经济工作会议找投资线索</a></td></tr>
+<tr><td>新浪财经</td><td><a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml" target="_blank" rel="noopener">中央经济工作会议五大看点权威解读</a></td></tr>
+<tr><td>格隆汇</td><td><a href="https://www.gelonghui.com/p/7727301" target="_blank" rel="noopener">经济工作会议：政策取向的四个判断</a></td></tr>
+<tr><td>第一财经</td><td><a href="https://www.yicai.com/news/103477180.html" target="_blank" rel="noopener">中央定调生育政策，促进人口长期均衡可持续发展</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">「中央经济工作会议五大看点权威解读」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">数据派视角</span>
+        <span class="angle-title">这个事件背后的核心数据是什么，趋势如何</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：中央经济工作会议五大看点权威解读&#10;核心角度：数据派视角：这个事件背后的核心数据是什么，趋势如何&#10;看点：「中央经济工作会议五大看点权威解读」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜券商首席解读新鲜出炉！循着中央经济工作会议找投资线索：https://m.21jingji.com/article/20261211/herald/c444128e75608b512d35950b325cb6b0.html&#10;- 新浪财经｜中央经济工作会议五大看点权威解读：https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml&#10;- 格隆汇｜经济工作会议：政策取向的四个判断：https://www.gelonghui.com/p/7727301&#10;- 第一财经｜中央定调生育政策，促进人口长期均衡可持续发展：https://www.yicai.com/news/103477180.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业视角</span>
+        <span class="angle-title">对相关行业和产业链的传导效应</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：中央经济工作会议五大看点权威解读&#10;核心角度：产业视角：对相关行业和产业链的传导效应&#10;看点：「中央经济工作会议五大看点权威解读」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜券商首席解读新鲜出炉！循着中央经济工作会议找投资线索：https://m.21jingji.com/article/20261211/herald/c444128e75608b512d35950b325cb6b0.html&#10;- 新浪财经｜中央经济工作会议五大看点权威解读：https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml&#10;- 格隆汇｜经济工作会议：政策取向的四个判断：https://www.gelonghui.com/p/7727301&#10;- 第一财经｜中央定调生育政策，促进人口长期均衡可持续发展：https://www.yicai.com/news/103477180.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">投资者视角</span>
+        <span class="angle-title">市场会如何反应，短期情绪和长期价值的博弈</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：中央经济工作会议五大看点权威解读&#10;核心角度：投资者视角：市场会如何反应，短期情绪和长期价值的博弈&#10;看点：「中央经济工作会议五大看点权威解读」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜券商首席解读新鲜出炉！循着中央经济工作会议找投资线索：https://m.21jingji.com/article/20261211/herald/c444128e75608b512d35950b325cb6b0.html&#10;- 新浪财经｜中央经济工作会议五大看点权威解读：https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml&#10;- 格隆汇｜经济工作会议：政策取向的四个判断：https://www.gelonghui.com/p/7727301&#10;- 第一财经｜中央定调生育政策，促进人口长期均衡可持续发展：https://www.yicai.com/news/103477180.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">为什么大众可能的第一反应是错的</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：中央经济工作会议五大看点权威解读&#10;核心角度：反常识观点：为什么大众可能的第一反应是错的&#10;看点：「中央经济工作会议五大看点权威解读」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜券商首席解读新鲜出炉！循着中央经济工作会议找投资线索：https://m.21jingji.com/article/20261211/herald/c444128e75608b512d35950b325cb6b0.html&#10;- 新浪财经｜中央经济工作会议五大看点权威解读：https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml&#10;- 格隆汇｜经济工作会议：政策取向的四个判断：https://www.gelonghui.com/p/7727301&#10;- 第一财经｜中央定调生育政策，促进人口长期均衡可持续发展：https://www.yicai.com/news/103477180.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">政策视角</span>
+        <span class="angle-title">政策层面可能如何应对，有没有工具箱</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：中央经济工作会议五大看点权威解读&#10;核心角度：政策视角：政策层面可能如何应对，有没有工具箱&#10;看点：「中央经济工作会议五大看点权威解读」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜券商首席解读新鲜出炉！循着中央经济工作会议找投资线索：https://m.21jingji.com/article/20261211/herald/c444128e75608b512d35950b325cb6b0.html&#10;- 新浪财经｜中央经济工作会议五大看点权威解读：https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml&#10;- 格隆汇｜经济工作会议：政策取向的四个判断：https://www.gelonghui.com/p/7727301&#10;- 第一财经｜中央定调生育政策，促进人口长期均衡可持续发展：https://www.yicai.com/news/103477180.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">🥉</div>
+  <span class="topic-title">华尔街见闻早餐FM-Radio | 2026年12月11日</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 3 个平台</span>
+    华尔街见闻、股吧、集思录
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>华尔街见闻</td><td><a href="https://wallstreetcn.com/articles/3787848" target="_blank" rel="noopener">华尔街见闻早餐FM-Radio | 2026年12月11日</a></td></tr>
+<tr><td>股吧</td><td><a href="http://caifuhao.eastmoney.com/news/20261211181828895338670" target="_blank" rel="noopener">卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！</a></td></tr>
+<tr><td>集思录</td><td><a href="https://www.jisilu.cn/question/527692" target="_blank" rel="noopener">2026-12-11 可转债 调仓</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">「华尔街见闻早餐FM-Radio | 2026年12」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">数据派视角</span>
+        <span class="angle-title">这个事件背后的核心数据是什么，趋势如何</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：华尔街见闻早餐FM-Radio | 2026年12月11日&#10;核心角度：数据派视角：这个事件背后的核心数据是什么，趋势如何&#10;看点：「华尔街见闻早餐FM-Radio | 2026年12」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜华尔街见闻早餐FM-Radio | 2026年12月11日：https://wallstreetcn.com/articles/3787848&#10;- 股吧｜卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！：http://caifuhao.eastmoney.com/news/20261211181828895338670&#10;- 集思录｜2026-12-11 可转债 调仓：https://www.jisilu.cn/question/527692&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业视角</span>
+        <span class="angle-title">对相关行业和产业链的传导效应</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：华尔街见闻早餐FM-Radio | 2026年12月11日&#10;核心角度：产业视角：对相关行业和产业链的传导效应&#10;看点：「华尔街见闻早餐FM-Radio | 2026年12」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜华尔街见闻早餐FM-Radio | 2026年12月11日：https://wallstreetcn.com/articles/3787848&#10;- 股吧｜卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！：http://caifuhao.eastmoney.com/news/20261211181828895338670&#10;- 集思录｜2026-12-11 可转债 调仓：https://www.jisilu.cn/question/527692&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">投资者视角</span>
+        <span class="angle-title">市场会如何反应，短期情绪和长期价值的博弈</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：华尔街见闻早餐FM-Radio | 2026年12月11日&#10;核心角度：投资者视角：市场会如何反应，短期情绪和长期价值的博弈&#10;看点：「华尔街见闻早餐FM-Radio | 2026年12」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜华尔街见闻早餐FM-Radio | 2026年12月11日：https://wallstreetcn.com/articles/3787848&#10;- 股吧｜卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！：http://caifuhao.eastmoney.com/news/20261211181828895338670&#10;- 集思录｜2026-12-11 可转债 调仓：https://www.jisilu.cn/question/527692&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">为什么大众可能的第一反应是错的</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：华尔街见闻早餐FM-Radio | 2026年12月11日&#10;核心角度：反常识观点：为什么大众可能的第一反应是错的&#10;看点：「华尔街见闻早餐FM-Radio | 2026年12」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜华尔街见闻早餐FM-Radio | 2026年12月11日：https://wallstreetcn.com/articles/3787848&#10;- 股吧｜卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！：http://caifuhao.eastmoney.com/news/20261211181828895338670&#10;- 集思录｜2026-12-11 可转债 调仓：https://www.jisilu.cn/question/527692&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">政策视角</span>
+        <span class="angle-title">政策层面可能如何应对，有没有工具箱</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：华尔街见闻早餐FM-Radio | 2026年12月11日&#10;核心角度：政策视角：政策层面可能如何应对，有没有工具箱&#10;看点：「华尔街见闻早餐FM-Radio | 2026年12」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜华尔街见闻早餐FM-Radio | 2026年12月11日：https://wallstreetcn.com/articles/3787848&#10;- 股吧｜卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！：http://caifuhao.eastmoney.com/news/20261211181828895338670&#10;- 集思录｜2026-12-11 可转债 调仓：https://www.jisilu.cn/question/527692&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">4️⃣</div>
+  <span class="topic-title">美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 2 个平台</span>
+    华尔街见闻、雪球
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>华尔街见闻</td><td><a href="https://wallstreetcn.com/articles/3787924" target="_blank" rel="noopener">美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块</a></td></tr>
+<tr><td>雪球</td><td><a href="http://www.xueqiu.com/9222280625/420731082" target="_blank" rel="noopener">美元流动性的观察与思考（2）</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+        <span class="angle-title">美股投资者：科技巨头财报季，AI叙事能否继续支撑估值</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块&#10;核心角度：美股投资者：科技巨头财报季，AI叙事能否继续支撑估值&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块：https://wallstreetcn.com/articles/3787924&#10;- 雪球｜美元流动性的观察与思考（2）：http://www.xueqiu.com/9222280625/420731082&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+        <span class="angle-title">A股映射：美股科技股的涨跌如何影响A股AI和半导体板块</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块&#10;核心角度：A股映射：美股科技股的涨跌如何影响A股AI和半导体板块&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块：https://wallstreetcn.com/articles/3787924&#10;- 雪球｜美元流动性的观察与思考（2）：http://www.xueqiu.com/9222280625/420731082&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">产业链视角</span>
+        <span class="angle-title">从芯片到应用，AI产业链哪个环节最受益</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块&#10;核心角度：产业链视角：从芯片到应用，AI产业链哪个环节最受益&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块：https://wallstreetcn.com/articles/3787924&#10;- 雪球｜美元流动性的观察与思考（2）：http://www.xueqiu.com/9222280625/420731082&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">科技巨头即便超预期也可能是“利好出尽”</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块&#10;核心角度：反常识观点：科技巨头即便超预期也可能是“利好出尽”&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块：https://wallstreetcn.com/articles/3787924&#10;- 雪球｜美元流动性的观察与思考（2）：http://www.xueqiu.com/9222280625/420731082&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+        <span class="angle-title">全球资金流向：美股科技调整是否导致资金向新兴市场回流</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块&#10;核心角度：全球资金流向：美股科技调整是否导致资金向新兴市场回流&#10;看点：全球科技股正在经历估值重定价。AI从“讲故事”到“业绩验证”的转换期，任何一个不及预期的财报或政策都可能引发连锁反应。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块：https://wallstreetcn.com/articles/3787924&#10;- 雪球｜美元流动性的观察与思考（2）：http://www.xueqiu.com/9222280625/420731082&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">5️⃣</div>
+  <span class="topic-title">我们是不是来到了内需924时刻（下）</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 2 个平台</span>
+    集思录、雪球
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>集思录</td><td><a href="https://www.jisilu.cn/question/527703" target="_blank" rel="noopener">黄金是不是到底了</a></td></tr>
+<tr><td>雪球</td><td><a href="http://www.xueqiu.com/4095935775/420665792" target="_blank" rel="noopener">我们是不是来到了内需924时刻（下）</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">消费数据是经济冷暖的最直接温度计。消费降级还是升级？数据之间的分歧反映了不同人群的感受差异。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">民生视角</span>
+        <span class="angle-title">物价上涨和收入预期的变化如何影响消费决策</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：我们是不是来到了内需924时刻（下）&#10;核心角度：民生视角：物价上涨和收入预期的变化如何影响消费决策&#10;看点：消费数据是经济冷暖的最直接温度计。消费降级还是升级？数据之间的分歧反映了不同人群的感受差异。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 集思录｜黄金是不是到底了：https://www.jisilu.cn/question/527703&#10;- 雪球｜我们是不是来到了内需924时刻（下）：http://www.xueqiu.com/4095935775/420665792&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业视角</span>
+        <span class="angle-title">消费分化——高端消费和性价比消费的冰火两重天</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：我们是不是来到了内需924时刻（下）&#10;核心角度：产业视角：消费分化——高端消费和性价比消费的冰火两重天&#10;看点：消费数据是经济冷暖的最直接温度计。消费降级还是升级？数据之间的分歧反映了不同人群的感受差异。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 集思录｜黄金是不是到底了：https://www.jisilu.cn/question/527703&#10;- 雪球｜我们是不是来到了内需924时刻（下）：http://www.xueqiu.com/4095935775/420665792&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">数据视角</span>
+        <span class="angle-title">社零、CPI、电商数据的信号是否一致</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：我们是不是来到了内需924时刻（下）&#10;核心角度：数据视角：社零、CPI、电商数据的信号是否一致&#10;看点：消费数据是经济冷暖的最直接温度计。消费降级还是升级？数据之间的分歧反映了不同人群的感受差异。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 集思录｜黄金是不是到底了：https://www.jisilu.cn/question/527703&#10;- 雪球｜我们是不是来到了内需924时刻（下）：http://www.xueqiu.com/4095935775/420665792&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">消费降级不一定是坏事，性价比经济正在崛起</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：我们是不是来到了内需924时刻（下）&#10;核心角度：反常识观点：消费降级不一定是坏事，性价比经济正在崛起&#10;看点：消费数据是经济冷暖的最直接温度计。消费降级还是升级？数据之间的分歧反映了不同人群的感受差异。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 集思录｜黄金是不是到底了：https://www.jisilu.cn/question/527703&#10;- 雪球｜我们是不是来到了内需924时刻（下）：http://www.xueqiu.com/4095935775/420665792&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">投资视角</span>
+        <span class="angle-title">消费板块何时真正触底，哪些细分赛道最先回暖</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：我们是不是来到了内需924时刻（下）&#10;核心角度：投资视角：消费板块何时真正触底，哪些细分赛道最先回暖&#10;看点：消费数据是经济冷暖的最直接温度计。消费降级还是升级？数据之间的分歧反映了不同人群的感受差异。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 集思录｜黄金是不是到底了：https://www.jisilu.cn/question/527703&#10;- 雪球｜我们是不是来到了内需924时刻（下）：http://www.xueqiu.com/4095935775/420665792&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">6️⃣</div>
+  <span class="topic-title">热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 2 个平台</span>
+    21财经、华尔街见闻
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>21财经</td><td><a href="https://m.21jingji.com/article/20261211/herald/f5526aed627886fd482a53ff7ea9a310.html" target="_blank" rel="noopener">热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%</a></td></tr>
+<tr><td>华尔街见闻</td><td><a href="https://wallstreetcn.com/articles/3787870" target="_blank" rel="noopener">算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">「热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">数据派视角</span>
+        <span class="angle-title">这个事件背后的核心数据是什么，趋势如何</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%&#10;核心角度：数据派视角：这个事件背后的核心数据是什么，趋势如何&#10;看点：「热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%：https://m.21jingji.com/article/20261211/herald/f5526aed627886fd482a53ff7ea9a310.html&#10;- 华尔街见闻｜算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高：https://wallstreetcn.com/articles/3787870&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业视角</span>
+        <span class="angle-title">对相关行业和产业链的传导效应</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%&#10;核心角度：产业视角：对相关行业和产业链的传导效应&#10;看点：「热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%：https://m.21jingji.com/article/20261211/herald/f5526aed627886fd482a53ff7ea9a310.html&#10;- 华尔街见闻｜算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高：https://wallstreetcn.com/articles/3787870&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">投资者视角</span>
+        <span class="angle-title">市场会如何反应，短期情绪和长期价值的博弈</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%&#10;核心角度：投资者视角：市场会如何反应，短期情绪和长期价值的博弈&#10;看点：「热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%：https://m.21jingji.com/article/20261211/herald/f5526aed627886fd482a53ff7ea9a310.html&#10;- 华尔街见闻｜算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高：https://wallstreetcn.com/articles/3787870&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">为什么大众可能的第一反应是错的</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%&#10;核心角度：反常识观点：为什么大众可能的第一反应是错的&#10;看点：「热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%：https://m.21jingji.com/article/20261211/herald/f5526aed627886fd482a53ff7ea9a310.html&#10;- 华尔街见闻｜算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高：https://wallstreetcn.com/articles/3787870&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">政策视角</span>
+        <span class="angle-title">政策层面可能如何应对，有没有工具箱</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%&#10;核心角度：政策视角：政策层面可能如何应对，有没有工具箱&#10;看点：「热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%：https://m.21jingji.com/article/20261211/herald/f5526aed627886fd482a53ff7ea9a310.html&#10;- 华尔街见闻｜算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高：https://wallstreetcn.com/articles/3787870&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">7️⃣</div>
+  <span class="topic-title">养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 2 个平台</span>
+    华尔街见闻、第一财经
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>华尔街见闻</td><td><a href="https://wallstreetcn.com/articles/3787922" target="_blank" rel="noopener">禾赛加码空间智能，瞄准机器人训练数据市场</a></td></tr>
+<tr><td>第一财经</td><td><a href="https://www.yicai.com/news/103469616.html" target="_blank" rel="noopener">养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">「养猫万元账单的背后：从陪伴机器人到智能诊」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">数据派视角</span>
+        <span class="angle-title">这个事件背后的核心数据是什么，趋势如何</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密&#10;核心角度：数据派视角：这个事件背后的核心数据是什么，趋势如何&#10;看点：「养猫万元账单的背后：从陪伴机器人到智能诊」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜禾赛加码空间智能，瞄准机器人训练数据市场：https://wallstreetcn.com/articles/3787922&#10;- 第一财经｜养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密：https://www.yicai.com/news/103469616.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业视角</span>
+        <span class="angle-title">对相关行业和产业链的传导效应</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密&#10;核心角度：产业视角：对相关行业和产业链的传导效应&#10;看点：「养猫万元账单的背后：从陪伴机器人到智能诊」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜禾赛加码空间智能，瞄准机器人训练数据市场：https://wallstreetcn.com/articles/3787922&#10;- 第一财经｜养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密：https://www.yicai.com/news/103469616.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">投资者视角</span>
+        <span class="angle-title">市场会如何反应，短期情绪和长期价值的博弈</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密&#10;核心角度：投资者视角：市场会如何反应，短期情绪和长期价值的博弈&#10;看点：「养猫万元账单的背后：从陪伴机器人到智能诊」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜禾赛加码空间智能，瞄准机器人训练数据市场：https://wallstreetcn.com/articles/3787922&#10;- 第一财经｜养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密：https://www.yicai.com/news/103469616.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">为什么大众可能的第一反应是错的</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密&#10;核心角度：反常识观点：为什么大众可能的第一反应是错的&#10;看点：「养猫万元账单的背后：从陪伴机器人到智能诊」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜禾赛加码空间智能，瞄准机器人训练数据市场：https://wallstreetcn.com/articles/3787922&#10;- 第一财经｜养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密：https://www.yicai.com/news/103469616.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">政策视角</span>
+        <span class="angle-title">政策层面可能如何应对，有没有工具箱</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密&#10;核心角度：政策视角：政策层面可能如何应对，有没有工具箱&#10;看点：「养猫万元账单的背后：从陪伴机器人到智能诊」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜禾赛加码空间智能，瞄准机器人训练数据市场：https://wallstreetcn.com/articles/3787922&#10;- 第一财经｜养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密：https://www.yicai.com/news/103469616.html&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">8️⃣</div>
+  <span class="topic-title">写在宁德时代跌破200元</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 2 个平台</span>
+    华尔街见闻、雪球
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>华尔街见闻</td><td><a href="https://wallstreetcn.com/articles/3787917" target="_blank" rel="noopener">印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场</a></td></tr>
+<tr><td>雪球</td><td><a href="http://www.xueqiu.com/9317949837/420456907" target="_blank" rel="noopener">写在宁德时代跌破200元</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">新能源板块陷入“基本面好但股价弱”的背离。产能过剩担忧和出口限制是悬在头上的两把剑，但行业增速并未放缓。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">数据派视角</span>
+        <span class="angle-title">装机量、产量、出口量的真实增速到底如何</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：写在宁德时代跌破200元&#10;核心角度：数据派视角：装机量、产量、出口量的真实增速到底如何&#10;看点：新能源板块陷入“基本面好但股价弱”的背离。产能过剩担忧和出口限制是悬在头上的两把剑，但行业增速并未放缓。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场：https://wallstreetcn.com/articles/3787917&#10;- 雪球｜写在宁德时代跌破200元：http://www.xueqiu.com/9317949837/420456907&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业链视角</span>
+        <span class="angle-title">从上游矿产到下游整车，利润分配在发生什么变化</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：写在宁德时代跌破200元&#10;核心角度：产业链视角：从上游矿产到下游整车，利润分配在发生什么变化&#10;看点：新能源板块陷入“基本面好但股价弱”的背离。产能过剩担忧和出口限制是悬在头上的两把剑，但行业增速并未放缓。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场：https://wallstreetcn.com/articles/3787917&#10;- 雪球｜写在宁德时代跌破200元：http://www.xueqiu.com/9317949837/420456907&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">全球视角</span>
+        <span class="angle-title">欧美关税和本地化要求对中国新能源出海的挑战</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：写在宁德时代跌破200元&#10;核心角度：全球视角：欧美关税和本地化要求对中国新能源出海的挑战&#10;看点：新能源板块陷入“基本面好但股价弱”的背离。产能过剩担忧和出口限制是悬在头上的两把剑，但行业增速并未放缓。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场：https://wallstreetcn.com/articles/3787917&#10;- 雪球｜写在宁德时代跌破200元：http://www.xueqiu.com/9317949837/420456907&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">业绩增长不等于股价上涨，市场提前定价了产能过剩</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：写在宁德时代跌破200元&#10;核心角度：反常识观点：业绩增长不等于股价上涨，市场提前定价了产能过剩&#10;看点：新能源板块陷入“基本面好但股价弱”的背离。产能过剩担忧和出口限制是悬在头上的两把剑，但行业增速并未放缓。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场：https://wallstreetcn.com/articles/3787917&#10;- 雪球｜写在宁德时代跌破200元：http://www.xueqiu.com/9317949837/420456907&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">技术视角</span>
+        <span class="angle-title">固态电池和新技术路线对现有产业链格局的冲击</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：写在宁德时代跌破200元&#10;核心角度：技术视角：固态电池和新技术路线对现有产业链格局的冲击&#10;看点：新能源板块陷入“基本面好但股价弱”的背离。产能过剩担忧和出口限制是悬在头上的两把剑，但行业增速并未放缓。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场：https://wallstreetcn.com/articles/3787917&#10;- 雪球｜写在宁德时代跌破200元：http://www.xueqiu.com/9317949837/420456907&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">9️⃣</div>
+  <span class="topic-title">预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 2 个平台</span>
+    21财经、集思录
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>21财经</td><td><a href="https://m.21jingji.com/article/20261211/herald/264f2fdc6ef16e8f1cd669dbca2260a4.html" target="_blank" rel="noopener">预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化</a></td></tr>
+<tr><td>集思录</td><td><a href="https://www.jisilu.cn/question/527720" target="_blank" rel="noopener">中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">「预约兑换限额调整、加强实名兑换管理 普通纪念币发行」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">数据派视角</span>
+        <span class="angle-title">这个事件背后的核心数据是什么，趋势如何</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化&#10;核心角度：数据派视角：这个事件背后的核心数据是什么，趋势如何&#10;看点：「预约兑换限额调整、加强实名兑换管理 普通纪念币发行」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化：https://m.21jingji.com/article/20261211/herald/264f2fdc6ef16e8f1cd669dbca2260a4.html&#10;- 集思录｜中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约：https://www.jisilu.cn/question/527720&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业视角</span>
+        <span class="angle-title">对相关行业和产业链的传导效应</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化&#10;核心角度：产业视角：对相关行业和产业链的传导效应&#10;看点：「预约兑换限额调整、加强实名兑换管理 普通纪念币发行」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化：https://m.21jingji.com/article/20261211/herald/264f2fdc6ef16e8f1cd669dbca2260a4.html&#10;- 集思录｜中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约：https://www.jisilu.cn/question/527720&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">投资者视角</span>
+        <span class="angle-title">市场会如何反应，短期情绪和长期价值的博弈</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化&#10;核心角度：投资者视角：市场会如何反应，短期情绪和长期价值的博弈&#10;看点：「预约兑换限额调整、加强实名兑换管理 普通纪念币发行」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化：https://m.21jingji.com/article/20261211/herald/264f2fdc6ef16e8f1cd669dbca2260a4.html&#10;- 集思录｜中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约：https://www.jisilu.cn/question/527720&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">为什么大众可能的第一反应是错的</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化&#10;核心角度：反常识观点：为什么大众可能的第一反应是错的&#10;看点：「预约兑换限额调整、加强实名兑换管理 普通纪念币发行」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化：https://m.21jingji.com/article/20261211/herald/264f2fdc6ef16e8f1cd669dbca2260a4.html&#10;- 集思录｜中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约：https://www.jisilu.cn/question/527720&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">政策视角</span>
+        <span class="angle-title">政策层面可能如何应对，有没有工具箱</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化&#10;核心角度：政策视角：政策层面可能如何应对，有没有工具箱&#10;看点：「预约兑换限额调整、加强实名兑换管理 普通纪念币发行」引发市场广泛关注。事件背后的深层逻辑和后续发展值得持续跟踪，其对相关板块和整体市场情绪的影响是核心看点。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 21财经｜预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化：https://m.21jingji.com/article/20261211/herald/264f2fdc6ef16e8f1cd669dbca2260a4.html&#10;- 集思录｜中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约：https://www.jisilu.cn/question/527720&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="topic-card">
+  <div class="topic-rank">🔟</div>
+  <span class="topic-title">AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘</span>
+  <div class="topic-meta">
+    <span class="tag">覆盖 2 个平台</span>
+    华尔街见闻、集思录
+  </div>
+  <table class="platform-table">
+    <thead><tr><th>平台</th><th>代表性标题</th></tr></thead>
+    <tbody><tr><td>华尔街见闻</td><td><a href="https://wallstreetcn.com/articles/3787915" target="_blank" rel="noopener">AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘</a></td></tr>
+<tr><td>集思录</td><td><a href="https://www.jisilu.cn/question/527721" target="_blank" rel="noopener">2026年度总结开始吧，大家收益如何？</a></td></tr>
+</tbody>
+  </table>
+  <div class="insight">
+    <div class="insight-label">💡 看点</div>
+    <div class="insight-text">「AI开始改变华尔街招聘？高盛考虑：削减至」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。</div>
+  </div>
+  <div class="angle">
+    <div class="angle-label">🔍 解读角度</div>
+    <div class="angle-item">
+  <div class="angle-row">
+    <span class="num">1</span>
+    <span class="angle-cat">数据派视角</span>
+        <span class="angle-title">这个事件背后的核心数据是什么，趋势如何</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘&#10;核心角度：数据派视角：这个事件背后的核心数据是什么，趋势如何&#10;看点：「AI开始改变华尔街招聘？高盛考虑：削减至」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘：https://wallstreetcn.com/articles/3787915&#10;- 集思录｜2026年度总结开始吧，大家收益如何？：https://www.jisilu.cn/question/527721&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">2</span>
+    <span class="angle-cat">产业视角</span>
+        <span class="angle-title">对相关行业和产业链的传导效应</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘&#10;核心角度：产业视角：对相关行业和产业链的传导效应&#10;看点：「AI开始改变华尔街招聘？高盛考虑：削减至」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘：https://wallstreetcn.com/articles/3787915&#10;- 集思录｜2026年度总结开始吧，大家收益如何？：https://www.jisilu.cn/question/527721&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">3</span>
+    <span class="angle-cat">投资者视角</span>
+        <span class="angle-title">市场会如何反应，短期情绪和长期价值的博弈</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘&#10;核心角度：投资者视角：市场会如何反应，短期情绪和长期价值的博弈&#10;看点：「AI开始改变华尔街招聘？高盛考虑：削减至」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘：https://wallstreetcn.com/articles/3787915&#10;- 集思录｜2026年度总结开始吧，大家收益如何？：https://www.jisilu.cn/question/527721&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">4</span>
+    <span class="angle-cat">反常识观点</span>
+        <span class="angle-title">为什么大众可能的第一反应是错的</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘&#10;核心角度：反常识观点：为什么大众可能的第一反应是错的&#10;看点：「AI开始改变华尔街招聘？高盛考虑：削减至」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘：https://wallstreetcn.com/articles/3787915&#10;- 集思录｜2026年度总结开始吧，大家收益如何？：https://www.jisilu.cn/question/527721&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div><div class="angle-item">
+  <div class="angle-row">
+    <span class="num">5</span>
+    <span class="angle-cat">政策视角</span>
+        <span class="angle-title">政策层面可能如何应对，有没有工具箱</span>
+    <button class="btn-prompt" onclick="showPromptModal(this)" data-prompt="你是一位财经短视频博主，请用&quot;暖叔&quot;风格，围绕以下话题和角度创作一段口播文案。&#10;&#10;话题：AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘&#10;核心角度：政策视角：政策层面可能如何应对，有没有工具箱&#10;看点：「AI开始改变华尔街招聘？高盛考虑：削减至」成为市场关注焦点，背后的AI信号值得深入解读。事件的连锁反应和后续走向将决定市场短期情绪。&#10;&#10;请严格遵循以下结构：&#10;1. 开头钩子：用反常识或强情绪切入，一句话抓住观众注意力。&#10;2. 中段反常识拆解：解释为什么大众当前的认知可能是错的，抛出对立面。&#10;3. 推进2-3层事实：逐层展开具体数据、事件或市场反应，不空泛。&#10;4. 结尾观察变量：指出接下来需要重点观察的信号，不下方向判断。&#10;&#10;暖叔风格固定规则（必须全部满足）：&#10;1. 字数控制在200-280字之间。&#10;2. 口语化、碎片化表达，像聊天而不是念稿。&#10;3. 事件与评论紧密咬合，不要脱离话题。&#10;4. 使用暖叔口语词，如&quot;说白了&quot;&quot;你看&quot;&quot;咱就说&quot;&quot;得明白&quot;等。&#10;5. 短句为主，避免复杂长句。&#10;6. 包含具体信息点、数据或真实细节。&#10;7. 人称使用&quot;我&quot;&quot;你&quot;&quot;我们&quot;，增强代入感。&#10;8. 禁止出现任何投资建议词汇，如&quot;买入&quot;&quot;卖出&quot;&quot;抄底&quot;&quot;满仓&quot;等。&#10;9. 禁止出现违规词汇、夸张恐吓用语。&#10;10. 禁止公众号腔、新闻播报腔。&#10;&#10;参考新闻源：&#10;- 华尔街见闻｜AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘：https://wallstreetcn.com/articles/3787915&#10;- 集思录｜2026年度总结开始吧，大家收益如何？：https://www.jisilu.cn/question/527721&#10;&#10;注意：不要包含时间要求（如&quot;15秒&quot;&quot;60秒&quot;&quot;120秒&quot;），不要给出任何投资买卖建议。只输出可直接用作口播文案的文本。">📝 生成提示词</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="conclusion">
+  <h2>📝 今日总结</h2>
+  <p>2026-12-12 上午，全球财经市场热点覆盖以下主线：</p>
+  <ul>
+<li><strong>外盘科技</strong>——鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</li>
+<li><strong>财经热点</strong>——中央经济工作会议五大看点权威解读</li>
+<li><strong>财经热点</strong>——华尔街见闻早餐FM-Radio | 2026年12月11日</li>
+<li><strong>外盘科技</strong>——美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块</li>
+<li><strong>消费经济</strong>——我们是不是来到了内需924时刻（下）</li>
+<li><strong>财经热点</strong>——热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%</li>
+<li><strong>财经热点</strong>——养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密</li>
+<li><strong>新能源</strong>——写在宁德时代跌破200元</li>
+<li><strong>财经热点</strong>——预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化</li>
+<li><strong>财经热点</strong>——AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘</li>
+  </ul>
+</div>
+
+<div class="modal-overlay" id="promptModal">
+  <div class="modal-content">
+    <h3>📝 生成提示词</h3>
+    <p style="color:#8b949e;font-size:0.85em;margin-bottom:8px;">以下提示词已包含话题、角度、看点与参考新闻源，可直接复制到任意AI生成口播文案</p>
+    <pre id="promptText"></pre>
+    <div class="copy-hint" id="copyHint">✅ 已自动复制到剪贴板</div>
+    <button class="modal-close" onclick="closePromptModal()">关闭</button>
+  </div>
+</div>
+
+<script>
+function showPromptModal(btn) {
+  const text = btn.getAttribute('data-prompt').replace(/&#10;/g, '\n');
+  document.getElementById('promptText').textContent = text;
+  document.getElementById('copyHint').style.display = 'none';
+  document.getElementById('promptModal').classList.add('active');
+  navigator.clipboard.writeText(text).then(() => {
+    document.getElementById('copyHint').style.display = 'block';
+  }).catch(() => {
+    document.getElementById('copyHint').textContent = '⚠️ 复制失败，请手动复制';
+    document.getElementById('copyHint').style.display = 'block';
+  });
+}
+function closePromptModal() {
+  document.getElementById('promptModal').classList.remove('active');
+}
+document.getElementById('promptModal').addEventListener('click', function(e) {
+  if (e.target === this) closePromptModal();
+});
+</script>
+
+<div class="generated-note">
+  🤖 本报告由 GitHub Actions 云端定时自动生成 · 数据来源：tophub.today · 2026-12-12 上午
+</div>
+
+</body>
+</html>

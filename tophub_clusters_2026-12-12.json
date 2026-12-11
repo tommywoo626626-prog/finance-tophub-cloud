@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-12",
+  "period": "上午",
+  "platforms": [
+    "雪球",
+    "21财经",
+    "股吧",
+    "华尔街见闻",
+    "集思录",
+    "第一财经",
+    "新浪财经",
+    "格隆汇"
+  ],
+  "total_topics": 204,
+  "clusters": [
+    {
+      "cluster_id": 160,
+      "representative_title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
+      "cover_count": 6,
+      "platforms": [
+        "华尔街见闻",
+        "新浪财经",
+        "格隆汇",
+        "第一财经",
+        "股吧",
+        "雪球"
+      ],
+      "score": 587.6666666666666,
+      "total_mentions": 16,
+      "avg_rank": 12.3,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
+          "url": "https://wallstreetcn.com/articles/3787760",
+          "rank": 1,
+          "heat": "17.4万"
+        },
+        {
+          "platform": "新浪财经",
+          "title": "重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml",
+          "rank": 1,
+          "heat": "9,987"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！",
+          "url": "https://www.gelonghui.com/p/7727303",
+          "rank": 1,
+          "heat": ""
+        },
+        {
+          "platform": "第一财经",
+          "title": "特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点",
+          "url": "https://www.yicai.com/news/103475670.html",
+          "rank": 6,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？",
+          "url": "http://caifuhao.eastmoney.com/news/20261211205515410941750",
+          "rank": 50,
+          "heat": "412"
+        },
+        {
+          "platform": "雪球",
+          "title": "随想407 美联储二次加息尘埃落定",
+          "url": "http://www.xueqiu.com/1438190065/420488027",
+          "rank": 15,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点",
+        "随想407 美联储二次加息尘埃落定",
+        "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
+        "内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系",
+        "狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链",
+        "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
+        "油价重挫！内塔尼亚胡下台、美国会施压，伊朗战事降级预期重燃",
+        "重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系",
+        "什么信号？马斯克重磅警告：AI数据中心债务危机已至！",
+        "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
+        "特朗普再度炮轰美联储：疯狂的利率政策导致美股市值蒸发2.3万亿美元!",
+        "以色列告别内塔尼亚胡时代：艾森科特是谁？他将把以色列带向何方？",
+        "从AI数据中心到整个美股：融资担忧蔓延，美元成避险赢家",
+        "“是时候了”！特朗普称内塔尼亚胡下台是以色列“重大转折点”，油市能安枕无忧了吗？",
+        "早报（12.11）| 一夜崩盘！美股、黄金狂泻，特朗普痛骂美联储“搞崩2.3万亿”；以色列内塔尼亚胡下台；DeepSeek或明年2月冲刺IPO！",
+        "估值1.67万亿、剑指科创板！DeepSeek冲刺IPO，梁文锋在抢什么？"
+      ]
+    },
+    {
+      "cluster_id": 109,
+      "representative_title": "中央经济工作会议五大看点权威解读",
+      "cover_count": 4,
+      "platforms": [
+        "21财经",
+        "新浪财经",
+        "格隆汇",
+        "第一财经"
+      ],
+      "score": 392.75,
+      "total_mentions": 7,
+      "avg_rank": 7.2,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "券商首席解读新鲜出炉！循着中央经济工作会议找投资线索",
+          "url": "https://m.21jingji.com/article/20261211/herald/c444128e75608b512d35950b325cb6b0.html",
+          "rank": 12,
+          "heat": "证券"
+        },
+        {
+          "platform": "新浪财经",
+          "title": "中央经济工作会议五大看点权威解读",
+          "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml",
+          "rank": 3,
+          "heat": "7,346"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "经济工作会议：政策取向的四个判断",
+          "url": "https://www.gelonghui.com/p/7727301",
+          "rank": 7,
+          "heat": ""
+        },
+        {
+          "platform": "第一财经",
+          "title": "中央定调生育政策，促进人口长期均衡可持续发展",
+          "url": "https://www.yicai.com/news/103477180.html",
+          "rank": 7,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "中央定调生育政策，促进人口长期均衡可持续发展",
+        "中央经济工作会议五大看点权威解读",
+        "券商首席解读新鲜出炉！循着中央经济工作会议找投资线索",
+        "定调2027！中央经济工作会议的房地产关键词",
+        "经济工作会议：政策取向的四个判断",
+        "中央经济工作会议的新提法",
+        "2026年中央经济工作会议十大看点"
+      ]
+    },
+    {
+      "cluster_id": 179,
+      "representative_title": "华尔街见闻早餐FM-Radio | 2026年12月11日",
+      "cover_count": 3,
+      "platforms": [
+        "华尔街见闻",
+        "股吧",
+        "集思录"
+      ],
+      "score": 297.0,
+      "total_mentions": 7,
+      "avg_rank": 3.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月11日",
+          "url": "https://wallstreetcn.com/articles/3787848",
+          "rank": 2,
+          "heat": "12.7万"
+        },
+        {
+          "platform": "股吧",
+          "title": "卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！",
+          "url": "http://caifuhao.eastmoney.com/news/20261211181828895338670",
+          "rank": 5,
+          "heat": "405"
+        },
+        {
+          "platform": "集思录",
+          "title": "2026-12-11 可转债 调仓",
+          "url": "https://www.jisilu.cn/question/527692",
+          "rank": 2,
+          "heat": "2064"
+        }
+      ],
+      "all_titles": [
+        "华尔街见闻早餐FM-Radio | 2026年12月11日",
+        "卧龙周末解盘【2026-12-#339】下周股市行情判断及股票分析！",
+        "【2026年12月12日，华为昇腾开源软件大会明日举行，在外围压力之下，华为再次亮剑 】",
+        "12/11 上午涨停股票",
+        "12/11  第一次有幸遇见",
+        "2026-12-11 可转债 调仓",
+        "怎么看中泰证券12月11日那么多抛盘但是今天这么强势"
+      ]
+    },
+    {
+      "cluster_id": 72,
+      "representative_title": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "雪球"
+      ],
+      "score": 196.0,
+      "total_mentions": 2,
+      "avg_rank": 4.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块",
+          "url": "https://wallstreetcn.com/articles/3787924",
+          "rank": 3,
+          "heat": ""
+        },
+        {
+          "platform": "雪球",
+          "title": "美元流动性的观察与思考（2）",
+          "url": "http://www.xueqiu.com/9222280625/420731082",
+          "rank": 5,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "美元流动性的观察与思考（2）",
+        "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块"
+      ]
+    },
+    {
+      "cluster_id": 167,
+      "representative_title": "我们是不是来到了内需924时刻（下）",
+      "cover_count": 2,
+      "platforms": [
+        "集思录",
+        "雪球"
+      ],
+      "score": 195.0,
+      "total_mentions": 2,
+      "avg_rank": 5.0,
+      "sources": [
+        {
+          "platform": "集思录",
+          "title": "黄金是不是到底了",
+          "url": "https://www.jisilu.cn/question/527703",
+          "rank": 7,
+          "heat": "684"
+        },
+        {
+          "platform": "雪球",
+          "title": "我们是不是来到了内需924时刻（下）",
+          "url": "http://www.xueqiu.com/4095935775/420665792",
+          "rank": 3,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "我们是不是来到了内需924时刻（下）",
+        "黄金是不是到底了"
+      ]
+    },
+    {
+      "cluster_id": 75,
+      "representative_title": "热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "华尔街见闻"
+      ],
+      "score": 195.0,
+      "total_mentions": 3,
+      "avg_rank": 5.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%",
+          "url": "https://m.21jingji.com/article/20261211/herald/f5526aed627886fd482a53ff7ea9a310.html",
+          "rank": 4,
+          "heat": "投资"
+        },
+        {
+          "platform": "华尔街见闻",
+          "title": "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高",
+          "url": "https://wallstreetcn.com/articles/3787870",
+          "rank": 6,
+          "heat": "鲍奕龙、张雅琦、李佳、杨宸"
+        }
+      ],
+      "all_titles": [
+        "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高",
+        "热门中概股爆发，理想汽车、蔚来、小马智行涨超7%，百度集团涨近6%",
+        "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高"
+      ]
+    },
+    {
+      "cluster_id": 77,
+      "representative_title": "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "第一财经"
+      ],
+      "score": 194.5,
+      "total_mentions": 2,
+      "avg_rank": 5.5,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "禾赛加码空间智能，瞄准机器人训练数据市场",
+          "url": "https://wallstreetcn.com/articles/3787922",
+          "rank": 8,
+          "heat": ""
+        },
+        {
+          "platform": "第一财经",
+          "title": "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密",
+          "url": "https://www.yicai.com/news/103469616.html",
+          "rank": 3,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密",
+        "禾赛加码空间智能，瞄准机器人训练数据市场"
+      ]
+    },
+    {
+      "cluster_id": 81,
+      "representative_title": "写在宁德时代跌破200元",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "雪球"
+      ],
+      "score": 190.0,
+      "total_mentions": 2,
+      "avg_rank": 10.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场",
+          "url": "https://wallstreetcn.com/articles/3787917",
+          "rank": 12,
+          "heat": ""
+        },
+        {
+          "platform": "雪球",
+          "title": "写在宁德时代跌破200元",
+          "url": "http://www.xueqiu.com/9317949837/420456907",
+          "rank": 8,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "写在宁德时代跌破200元",
+        "印度IPO连续第三年创纪录：今年募资213亿美元，2027年仍有逾200家公司候场"
+      ]
+    },
+    {
+      "cluster_id": 177,
+      "representative_title": "预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "集思录"
+      ],
+      "score": 188.5,
+      "total_mentions": 2,
+      "avg_rank": 11.5,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化",
+          "url": "https://m.21jingji.com/article/20261211/herald/264f2fdc6ef16e8f1cd669dbca2260a4.html",
+          "rank": 6,
+          "heat": "金融"
+        },
+        {
+          "platform": "集思录",
+          "title": "中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约",
+          "url": "https://www.jisilu.cn/question/527720",
+          "rank": 17,
+          "heat": "301"
+        }
+      ],
+      "all_titles": [
+        "预约兑换限额调整、加强实名兑换管理 普通纪念币发行机制迎优化",
+        "中国人民银行进一步优化普通纪念币发行机制，2027年贺岁纪念币和纪念钞2026年12月22日开启预约"
+      ]
+    },
+    {
+      "cluster_id": 183,
+      "representative_title": "AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "集思录"
+      ],
+      "score": 181.0,
+      "total_mentions": 2,
+      "avg_rank": 19.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘",
+          "url": "https://wallstreetcn.com/articles/3787915",
+          "rank": 15,
+          "heat": ""
+        },
+        {
+          "platform": "集思录",
+          "title": "2026年度总结开始吧，大家收益如何？",
+          "url": "https://www.jisilu.cn/question/527721",
+          "rank": 23,
+          "heat": "87"
+        }
+      ],
+      "all_titles": [
+        "AI开始改变华尔街招聘？高盛考虑：削减至少10%投行初级岗位年度招聘",
+        "2026年度总结开始吧，大家收益如何？"
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "representative_title": "平安产险龙泉：以农业保险“四张名片”服务乡村全面振兴",
+      "cover_count": 1,
+      "platforms": [
+        "第一财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "平安产险龙泉：以农业保险“四张名片”服务乡村全面振兴",
+          "url": "https://www.yicai.com/news/103476576.html",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "平安产险龙泉：以农业保险“四张名片”服务乡村全面振兴"
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "representative_title": "随想408 内外环境不同，短期风偏主导",
+      "cover_count": 1,
+      "platforms": [
+        "雪球"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "雪球",
+          "title": "随想408 内外环境不同，短期风偏主导",
+          "url": "http://www.xueqiu.com/1438190065/420643550",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "随想408 内外环境不同，短期风偏主导"
+      ]
+    },
+    {
+      "cluster_id": 50,
+      "representative_title": "蕴力同行·浙江智造 链通未来",
+      "cover_count": 1,
+      "platforms": [
+        "21财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "蕴力同行·浙江智造 链通未来",
+          "url": "https://m.21jingji.com/article/20261204/herald/fbb6802caddaafe35a730e6421929d23.html",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "蕴力同行·浙江智造 链通未来"
+      ]
+    },
+    {
+      "cluster_id": 70,
+      "representative_title": "“无人医药研发”！下一个“医药巨头”是AI实验室？",
+      "cover_count": 1,
+      "platforms": [
+        "华尔街见闻"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "“无人医药研发”！下一个“医药巨头”是AI实验室？",
+          "url": "https://wallstreetcn.com/charts/41960345",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "“无人医药研发”！下一个“医药巨头”是AI实验室？"
+      ]
+    },
+    {
+      "cluster_id": 91,
+      "representative_title": "瑞幸们流水式合作，IP联名进入“大通胀时代”？",
+      "cover_count": 1,
+      "platforms": [
+        "第一财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "瑞幸们流水式合作，IP联名进入“大通胀时代”？",
+          "url": "https://cbndata.com/information/296118",
+          "rank": 1,
+          "heat": "TopMarketing"
+        }
+      ],
+      "all_titles": [
+        "瑞幸们流水式合作，IP联名进入“大通胀时代”？"
+      ]
+    }
+  ]
+}
