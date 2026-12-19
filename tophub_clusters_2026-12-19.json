@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-19",
+  "period": "下午",
+  "platforms": [
+    "雪球",
+    "21财经",
+    "集思录",
+    "股吧",
+    "新浪财经",
+    "格隆汇",
+    "第一财经",
+    "华尔街见闻"
+  ],
+  "total_topics": 192,
+  "clusters": [
+    {
+      "cluster_id": 81,
+      "representative_title": "哈尔滨市政府主要负责人，今天被四部门约谈！人民日报：对濒死猪肉事件必须一查到底",
+      "cover_count": 4,
+      "platforms": [
+        "21财经",
+        "华尔街见闻",
+        "新浪财经",
+        "格隆汇"
+      ],
+      "score": 394.5,
+      "total_mentions": 11,
+      "avg_rank": 5.5,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "人民日报：让尊界事件成为中国汽车向上的一个“支点”",
+          "url": "https://m.21jingji.com/article/20261219/herald/b3e861cd47e6daedd06fdbf98a36d7ae.html",
+          "rank": 8,
+          "heat": "公司"
+        },
+        {
+          "platform": "华尔街见闻",
+          "title": "官方调查：尊界V800刹车设计有问题！",
+          "url": "https://wallstreetcn.com/articles/3788482",
+          "rank": 3,
+          "heat": "7.7万"
+        },
+        {
+          "platform": "新浪财经",
+          "title": "哈尔滨市政府主要负责人，今天被四部门约谈！人民日报：对濒死猪肉事件必须一查到底",
+          "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkerwcs0275358.shtml",
+          "rank": 1,
+          "heat": "1,558"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "“尊界V800事件”调查结果公布，江淮汽车召回25321辆车",
+          "url": "https://www.gelonghui.com/p/7798405",
+          "rank": 10,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "官方调查：尊界V800刹车设计有问题！",
+        "哈尔滨市政府主要负责人，今天被四部门约谈！人民日报：对濒死猪肉事件必须一查到底",
+        "尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长",
+        "三部门通报！尊界V800刹车踏板支架断裂原因公布",
+        "人民日报：让尊界事件成为中国汽车向上的一个“支点”",
+        "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+        "一键回顾“尊界V800事件”时间线",
+        "江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布",
+        "官方调查：尊界V800刹车设计有问题！",
+        "美国会：15年内禁止引入中国汽车；美国网民直言：“美国人更想买中国车了”",
+        "“尊界V800事件”调查结果公布，江淮汽车召回25321辆车"
+      ]
+    },
+    {
+      "cluster_id": 87,
+      "representative_title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
+      "cover_count": 4,
+      "platforms": [
+        "华尔街见闻",
+        "新浪财经",
+        "格隆汇",
+        "雪球"
+      ],
+      "score": 392.75,
+      "total_mentions": 6,
+      "avg_rank": 7.2,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
+          "url": "https://wallstreetcn.com/articles/3788416",
+          "rank": 1,
+          "heat": "12.9万"
+        },
+        {
+          "platform": "新浪财经",
+          "title": "12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5608847.shtml",
+          "rank": 6,
+          "heat": "1,166"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "直逼SpaceX！Anthropic股价17天翻倍，市值首破2万亿",
+          "url": "https://www.gelonghui.com/p/7798438",
+          "rank": 8,
+          "heat": ""
+        },
+        {
+          "platform": "雪球",
+          "title": "科创50纳入巨头，PE从100速降至44（12.17）",
+          "url": "http://www.xueqiu.com/9391624441/421321819",
+          "rank": 14,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "科创50纳入巨头，PE从100速降至44（12.17）",
+        "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
+        "12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数",
+        "12月19日美股成交额前20：Anthropic大涨逾12%，美光放量重挫",
+        "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
+        "直逼SpaceX！Anthropic股价17天翻倍，市值首破2万亿"
+      ]
+    },
+    {
+      "cluster_id": 102,
+      "representative_title": "美光最新财报：当87%毛利率走平之后",
+      "cover_count": 2,
+      "platforms": [
+        "格隆汇",
+        "雪球"
+      ],
+      "score": 193.5,
+      "total_mentions": 2,
+      "avg_rank": 6.5,
+      "sources": [
+        {
+          "platform": "格隆汇",
+          "title": "美光最新财报：当87%毛利率走平之后",
+          "url": "https://www.gelonghui.com/p/7796949",
+          "rank": 2,
+          "heat": ""
+        },
+        {
+          "platform": "雪球",
+          "title": "毛利率是财报最核心指标",
+          "url": "http://www.xueqiu.com/1570948910/421323171",
+          "rank": 11,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "毛利率是财报最核心指标",
+        "美光最新财报：当87%毛利率走平之后"
+      ]
+    },
+    {
+      "cluster_id": 107,
+      "representative_title": "沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "格隆汇"
+      ],
+      "score": 193.5,
+      "total_mentions": 2,
+      "avg_rank": 6.5,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌",
+          "url": "https://wallstreetcn.com/articles/3788395",
+          "rank": 6,
+          "heat": "4.1万"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "A股收评：超3700股下跌，人形机器人板块回调，海南概念大涨",
+          "url": "https://www.gelonghui.com/p/7797283",
+          "rank": 7,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌",
+        "A股收评：超3700股下跌，人形机器人板块回调，海南概念大涨"
+      ]
+    },
+    {
+      "cluster_id": 83,
+      "representative_title": "2026搜狐时尚盛典12月19日启幕",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "华尔街见闻"
+      ],
+      "score": 193.5,
+      "total_mentions": 3,
+      "avg_rank": 6.5,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "2026搜狐时尚盛典12月19日启幕",
+          "url": "https://m.21jingji.com/article/20261217/herald/e45ebb7d7e4409c37a4c3f611a01bc99.html",
+          "rank": 3,
+          "heat": ""
+        },
+        {
+          "platform": "华尔街见闻",
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月19日",
+          "url": "https://wallstreetcn.com/articles/3788478",
+          "rank": 10,
+          "heat": "3.8万"
+        }
+      ],
+      "all_titles": [
+        "华尔街见闻早餐FM-Radio | 2026年12月19日",
+        "2026搜狐时尚盛典12月19日启幕",
+        "华尔街见闻早餐FM-Radio | 2026年12月19日"
+      ]
+    },
+    {
+      "cluster_id": 180,
+      "representative_title": "2027年银行展望，相对估值和绝对估值",
+      "cover_count": 2,
+      "platforms": [
+        "第一财经",
+        "雪球"
+      ],
+      "score": 191.0,
+      "total_mentions": 2,
+      "avg_rank": 9.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "直播 | 2027年大展望-宏观经济与大类资产策略会",
+          "url": "https://www.yicai.com/live/103493424.html",
+          "rank": 9,
+          "heat": ""
+        },
+        {
+          "platform": "雪球",
+          "title": "2027年银行展望，相对估值和绝对估值",
+          "url": "http://www.xueqiu.com/1062170191/421265363",
+          "rank": 9,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "2027年银行展望，相对估值和绝对估值",
+        "直播 | 2027年大展望-宏观经济与大类资产策略会"
+      ]
+    },
+    {
+      "cluster_id": 65,
+      "representative_title": "A股重要调整，明起实施",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "第一财经"
+      ],
+      "score": 190.5,
+      "total_mentions": 2,
+      "avg_rank": 9.5,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "美股重要调整，下周一（12月21日）生效",
+          "url": "https://m.21jingji.com/article/20261219/herald/5d7e3aea9fbe73e89e1aaba7912d96bb.html",
+          "rank": 16,
+          "heat": "视频"
+        },
+        {
+          "platform": "第一财经",
+          "title": "A股重要调整，明起实施",
+          "url": "https://www.yicai.com/news/103479931.html",
+          "rank": 3,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "A股重要调整，明起实施",
+        "美股重要调整，下周一（12月21日）生效"
+      ]
+    },
+    {
+      "cluster_id": 64,
+      "representative_title": "多方呵护资本市场，稳市部署转向制度化",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "第一财经"
+      ],
+      "score": 189.0,
+      "total_mentions": 2,
+      "avg_rank": 11.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "中央密集部署稳市机制后，吴清召开座谈会：与会者提了五条建议",
+          "url": "https://m.21jingji.com/article/20261219/herald/7a191be3f10a8e6f05ae94bcaa9fd356.html",
+          "rank": 15,
+          "heat": "证券"
+        },
+        {
+          "platform": "第一财经",
+          "title": "多方呵护资本市场，稳市部署转向制度化",
+          "url": "https://www.yicai.com/news/103480155.html",
+          "rank": 7,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "多方呵护资本市场，稳市部署转向制度化",
+        "中央密集部署稳市机制后，吴清召开座谈会：与会者提了五条建议"
+      ]
+    },
+    {
+      "cluster_id": 130,
+      "representative_title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "股吧"
+      ],
+      "score": 182.0,
+      "total_mentions": 2,
+      "avg_rank": 18.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+          "url": "https://wallstreetcn.com/articles/3788471",
+          "rank": 16,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "美国加息的影响",
+          "url": "http://caifuhao.eastmoney.com/news/20260920121830060593490",
+          "rank": 20,
+          "heat": "62"
+        }
+      ],
+      "all_titles": [
+        "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+        "美国加息的影响"
+      ]
+    },
+    {
+      "cluster_id": 166,
+      "representative_title": "苏利转债-上市公司沟通情况",
+      "cover_count": 2,
+      "platforms": [
+        "股吧",
+        "集思录"
+      ],
+      "score": 180.5,
+      "total_mentions": 2,
+      "avg_rank": 19.5,
+      "sources": [
+        {
+          "platform": "股吧",
+          "title": "利润滑坡并不可怕！可怕的是市场刻意放大公司股价跌幅，大幅做空公司股价。这样做的后果，损害的是上市公司形象，吹冷了市场投资者的心！",
+          "url": "http://caifuhao.eastmoney.com/news/20260919172446903773170",
+          "rank": 33,
+          "heat": "282"
+        },
+        {
+          "platform": "集思录",
+          "title": "苏利转债-上市公司沟通情况",
+          "url": "https://www.jisilu.cn/question/527938",
+          "rank": 6,
+          "heat": "907"
+        }
+      ],
+      "all_titles": [
+        "利润滑坡并不可怕！可怕的是市场刻意放大公司股价跌幅，大幅做空公司股价。这样做的后果，损害的是上市公司形象，吹冷了市场投资者的心！",
+        "苏利转债-上市公司沟通情况"
+      ]
+    },
+    {
+      "cluster_id": 154,
+      "representative_title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "股吧"
+      ],
+      "score": 177.0,
+      "total_mentions": 4,
+      "avg_rank": 23.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
+          "url": "https://wallstreetcn.com/articles/3788486",
+          "rank": 2,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "【全球观市】美联储加息落地，美股科技后市怎么看？",
+          "url": "http://caifuhao.eastmoney.com/news/20260920102949244411300",
+          "rank": 44,
+          "heat": "104"
+        }
+      ],
+      "all_titles": [
+        "被誉为华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂，美联储明年或仅加息一次，5%的美债收益率将是常态 | Alpha峰会",
+        "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
+        "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！",
+        "【全球观市】美联储加息落地，美股科技后市怎么看？"
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "representative_title": "独家｜宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元",
+      "cover_count": 1,
+      "platforms": [
+        "第一财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "独家｜宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元",
+          "url": "https://www.yicai.com/news/103479728.html",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "独家｜宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元"
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "representative_title": "权衡利弊，取其轻。",
+      "cover_count": 1,
+      "platforms": [
+        "雪球"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "雪球",
+          "title": "权衡利弊，取其轻。",
+          "url": "http://www.xueqiu.com/2426670165/421513018",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "权衡利弊，取其轻。"
+      ]
+    },
+    {
+      "cluster_id": 50,
+      "representative_title": "全球央行“各行其道”",
+      "cover_count": 1,
+      "platforms": [
+        "21财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "全球央行“各行其道”",
+          "url": "https://m.21jingji.com/article/20261219/0685c84b8e1f55aac47db04fe88d7fb5.html",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "全球央行“各行其道”"
+      ]
+    },
+    {
+      "cluster_id": 70,
+      "representative_title": "广发证券刘晨明：未来一个季度超跌反弹概率较大，1月下旬至两会是较佳窗口",
+      "cover_count": 1,
+      "platforms": [
+        "华尔街见闻"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "广发证券刘晨明：未来一个季度超跌反弹概率较大，1月下旬至两会是较佳窗口",
+          "url": "https://wallstreetcn.com/charts/41960386",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "广发证券刘晨明：未来一个季度超跌反弹概率较大，1月下旬至两会是较佳窗口"
+      ]
+    }
+  ]
+}
