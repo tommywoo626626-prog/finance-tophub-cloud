@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-26",
+  "period": "下午",
+  "platforms": [
+    "新浪财经",
+    "格隆汇",
+    "21财经",
+    "第一财经",
+    "股吧",
+    "集思录",
+    "华尔街见闻",
+    "雪球"
+  ],
+  "total_topics": 198,
+  "clusters": [
+    {
+      "cluster_id": 182,
+      "representative_title": "直播 | 2027年大展望-宏观经济与大类资产策略会",
+      "cover_count": 4,
+      "platforms": [
+        "华尔街见闻",
+        "第一财经",
+        "股吧",
+        "雪球"
+      ],
+      "score": 387.0,
+      "total_mentions": 7,
+      "avg_rank": 13.0,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+          "url": "https://wallstreetcn.com/articles/3788913",
+          "rank": 4,
+          "heat": ""
+        },
+        {
+          "platform": "第一财经",
+          "title": "直播 | 2027年大展望-宏观经济与大类资产策略会",
+          "url": "https://www.yicai.com/live/103493424.html",
+          "rank": 1,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "海外掀起新一轮加息浪潮，大类资产表现顽强",
+          "url": "http://caifuhao.eastmoney.com/news/20260919234526900191510",
+          "rank": 42,
+          "heat": "0"
+        },
+        {
+          "platform": "雪球",
+          "title": "2027 CA投资策略展望",
+          "url": "http://www.xueqiu.com/5068022281/422258507",
+          "rank": 5,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "2027 CA投资策略展望",
+        "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+        "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+        "海外掀起新一轮加息浪潮，大类资产表现顽强",
+        "直播 | 2027年大展望-宏观经济与大类资产策略会",
+        "首席策略荟 | 驭势2027：周期寻机 跨年布局",
+        "扬帆启势 汇起新元丨2027汇正财经年度策略会"
+      ]
+    },
+    {
+      "cluster_id": 108,
+      "representative_title": "商务部：美国出口管制立法如若实施，中方必将坚决反制",
+      "cover_count": 3,
+      "platforms": [
+        "华尔街见闻",
+        "新浪财经",
+        "格隆汇"
+      ],
+      "score": 296.6666666666667,
+      "total_mentions": 3,
+      "avg_rank": 3.3,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "商务部：美国出口管制立法如若实施，中方必将坚决反制",
+          "url": "https://wallstreetcn.com/articles/3788930",
+          "rank": 1,
+          "heat": "6.7万"
+        },
+        {
+          "platform": "新浪财经",
+          "title": "商务部新闻发言人就两起行政处罚案答记者问",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfawqr6803867.shtml",
+          "rank": 2,
+          "heat": "7,420"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "商务部就美拟签署《2026年出口管制现代化法案》答记者问",
+          "url": "https://www.gelonghui.com/p/7854265",
+          "rank": 7,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "商务部：美国出口管制立法如若实施，中方必将坚决反制",
+        "商务部新闻发言人就两起行政处罚案答记者问",
+        "商务部就美拟签署《2026年出口管制现代化法案》答记者问"
+      ]
+    },
+    {
+      "cluster_id": 196,
+      "representative_title": "剃头匠2026实盘总结：事件驱动策略第一年，全年+15.2%，胜率45.7%，扛住中位数-26.76",
+      "cover_count": 3,
+      "platforms": [
+        "第一财经",
+        "集思录",
+        "雪球"
+      ],
+      "score": 288.0,
+      "total_mentions": 3,
+      "avg_rank": 12.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "AI搜索时代：2026品牌营销策略洞察——智能硬件篇",
+          "url": "https://cbndata.com/report/3365/detail",
+          "rank": 9,
+          "heat": "消费AI观察"
+        },
+        {
+          "platform": "集思录",
+          "title": "剃头匠2026实盘总结：事件驱动策略第一年，全年+15.2%，胜率45.7%，扛住中位数-26.76",
+          "url": "https://www.jisilu.cn/question/528157",
+          "rank": 8,
+          "heat": "901"
+        },
+        {
+          "platform": "雪球",
+          "title": "2026年，我的黄金股投资策略之变",
+          "url": "http://www.xueqiu.com/7448161277/422104746",
+          "rank": 19,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "2026年，我的黄金股投资策略之变",
+        "剃头匠2026实盘总结：事件驱动策略第一年，全年+15.2%，胜率45.7%，扛住中位数-26.76",
+        "AI搜索时代：2026品牌营销策略洞察——智能硬件篇"
+      ]
+    },
+    {
+      "cluster_id": 104,
+      "representative_title": "A股收评：指数集体下跌！人形机器人板块回调，港口概念逆势走强",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "格隆汇"
+      ],
+      "score": 196.0,
+      "total_mentions": 2,
+      "avg_rank": 4.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "2026年我国人形机器人出货量占全球九成以上",
+          "url": "https://m.21jingji.com/article/20261226/herald/38b2d28a156f0b1b488d27bac5eb09fa.html",
+          "rank": 5,
+          "heat": "宏观"
+        },
+        {
+          "platform": "格隆汇",
+          "title": "A股收评：指数集体下跌！人形机器人板块回调，港口概念逆势走强",
+          "url": "https://www.gelonghui.com/p/7852660",
+          "rank": 3,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "2026年我国人形机器人出货量占全球九成以上",
+        "A股收评：指数集体下跌！人形机器人板块回调，港口概念逆势走强"
+      ]
+    },
+    {
+      "cluster_id": 183,
+      "representative_title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "第一财经"
+      ],
+      "score": 195.5,
+      "total_mentions": 2,
+      "avg_rank": 4.5,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
+          "url": "https://wallstreetcn.com/articles/3788968",
+          "rank": 3,
+          "heat": ""
+        },
+        {
+          "platform": "第一财经",
+          "title": "价值与投资 | 寻找新周期下产业价值新锚点",
+          "url": "https://www.yicai.com/live/103502886.html",
+          "rank": 6,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
+        "价值与投资 | 寻找新周期下产业价值新锚点"
+      ]
+    },
+    {
+      "cluster_id": 70,
+      "representative_title": "人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向",
+      "cover_count": 2,
+      "platforms": [
+        "21财经",
+        "华尔街见闻"
+      ],
+      "score": 193.0,
+      "total_mentions": 2,
+      "avg_rank": 7.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
+          "url": "https://m.21jingji.com/article/20261226/herald/962bb891be0bc4ac92a1fe4ec8c9bf3c.html",
+          "rank": 13,
+          "heat": "宏观"
+        },
+        {
+          "platform": "华尔街见闻",
+          "title": "人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向",
+          "url": "https://wallstreetcn.com/articles/3788969",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
+        "人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向"
+      ]
+    },
+    {
+      "cluster_id": 110,
+      "representative_title": "单家媒体年费破亿，Meta的AI新闻采购底牌藏不住了！",
+      "cover_count": 2,
+      "platforms": [
+        "华尔街见闻",
+        "格隆汇"
+      ],
+      "score": 185.5,
+      "total_mentions": 2,
+      "avg_rank": 14.5,
+      "sources": [
+        {
+          "platform": "华尔街见闻",
+          "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+          "url": "https://wallstreetcn.com/articles/3788953",
+          "rank": 20,
+          "heat": ""
+        },
+        {
+          "platform": "格隆汇",
+          "title": "单家媒体年费破亿，Meta的AI新闻采购底牌藏不住了！",
+          "url": "https://www.gelonghui.com/p/7854502",
+          "rank": 9,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+        "单家媒体年费破亿，Meta的AI新闻采购底牌藏不住了！"
+      ]
+    },
+    {
+      "cluster_id": 180,
+      "representative_title": "直播丨未来20·2026 A股上市公司成长力年会",
+      "cover_count": 2,
+      "platforms": [
+        "第一财经",
+        "股吧"
+      ],
+      "score": 182.0,
+      "total_mentions": 2,
+      "avg_rank": 18.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "直播丨未来20·2026 A股上市公司成长力年会",
+          "url": "https://www.yicai.com/live/103494849.html",
+          "rank": 3,
+          "heat": ""
+        },
+        {
+          "platform": "股吧",
+          "title": "利润滑坡并不可怕！可怕的是市场刻意放大公司股价跌幅，大幅做空公司股价。这样做的后果，损害的是上市公司形象，吹冷了市场投资者的心！",
+          "url": "http://caifuhao.eastmoney.com/news/20260919172446903773170",
+          "rank": 33,
+          "heat": "282"
+        }
+      ],
+      "all_titles": [
+        "利润滑坡并不可怕！可怕的是市场刻意放大公司股价跌幅，大幅做空公司股价。这样做的后果，损害的是上市公司形象，吹冷了市场投资者的心！",
+        "直播丨未来20·2026 A股上市公司成长力年会"
+      ]
+    },
+    {
+      "cluster_id": 175,
+      "representative_title": "可转债的整体换手率14%。这太活跃了吧？",
+      "cover_count": 2,
+      "platforms": [
+        "股吧",
+        "集思录"
+      ],
+      "score": 177.5,
+      "total_mentions": 2,
+      "avg_rank": 22.5,
+      "sources": [
+        {
+          "platform": "股吧",
+          "title": "当前可转债的出路在哪",
+          "url": "http://caifuhao.eastmoney.com/news/20260920084722181666060",
+          "rank": 31,
+          "heat": "269"
+        },
+        {
+          "platform": "集思录",
+          "title": "可转债的整体换手率14%。这太活跃了吧？",
+          "url": "https://www.jisilu.cn/question/528155",
+          "rank": 14,
+          "heat": "616"
+        }
+      ],
+      "all_titles": [
+        "当前可转债的出路在哪",
+        "可转债的整体换手率14%。这太活跃了吧？"
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "representative_title": "2亿元卖掉年收入9亿元的中国业务，燕麦奶网红Oatly为何放手？",
+      "cover_count": 1,
+      "platforms": [
+        "第一财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "2亿元卖掉年收入9亿元的中国业务，燕麦奶网红Oatly为何放手？",
+          "url": "https://www.yicai.com/news/103503009.html",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "2亿元卖掉年收入9亿元的中国业务，燕麦奶网红Oatly为何放手？"
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "representative_title": "照图索骥之新和成：全球 VE 产能第一、蛋氨酸成本位次第二，四类产品共用一个客户群",
+      "cover_count": 1,
+      "platforms": [
+        "雪球"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "雪球",
+          "title": "照图索骥之新和成：全球 VE 产能第一、蛋氨酸成本位次第二，四类产品共用一个客户群",
+          "url": "http://www.xueqiu.com/6889384382/422397360",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "照图索骥之新和成：全球 VE 产能第一、蛋氨酸成本位次第二，四类产品共用一个客户群"
+      ]
+    },
+    {
+      "cluster_id": 40,
+      "representative_title": "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”",
+      "cover_count": 1,
+      "platforms": [
+        "新浪财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "新浪财经",
+          "title": "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfaftp1281234.shtml",
+          "rank": 1,
+          "heat": "15,114"
+        }
+      ],
+      "all_titles": [
+        "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”"
+      ]
+    },
+    {
+      "cluster_id": 50,
+      "representative_title": "详解财政部2027年重点工作",
+      "cover_count": 1,
+      "platforms": [
+        "21财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "21财经",
+          "title": "详解财政部2027年重点工作",
+          "url": "https://m.21jingji.com/article/20261226/herald/b11c763e58efc8f809da9f5515683dc4.html",
+          "rank": 1,
+          "heat": "宏观"
+        }
+      ],
+      "all_titles": [
+        "详解财政部2027年重点工作"
+      ]
+    },
+    {
+      "cluster_id": 92,
+      "representative_title": "爆火的“百元一日聚”，为什么开始闭店？",
+      "cover_count": 1,
+      "platforms": [
+        "第一财经"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "第一财经",
+          "title": "爆火的“百元一日聚”，为什么开始闭店？",
+          "url": "https://cbndata.com/information/296172",
+          "rank": 1,
+          "heat": "深氪新消费"
+        }
+      ],
+      "all_titles": [
+        "爆火的“百元一日聚”，为什么开始闭店？"
+      ]
+    },
+    {
+      "cluster_id": 102,
+      "representative_title": "ETF风向标|多只宽基ETF午后放量，中韩半导体ETF、科创半导体ETF、创业板ETF和科创50ETF成交额居前，沪深300ETF、科创50ETF、中证500ETF和国债ETF近5日“吸金”居前",
+      "cover_count": 1,
+      "platforms": [
+        "格隆汇"
+      ],
+      "score": 99.0,
+      "total_mentions": 1,
+      "avg_rank": 1.0,
+      "sources": [
+        {
+          "platform": "格隆汇",
+          "title": "ETF风向标|多只宽基ETF午后放量，中韩半导体ETF、科创半导体ETF、创业板ETF和科创50ETF成交额居前，沪深300ETF、科创50ETF、中证500ETF和国债ETF近5日“吸金”居前",
+          "url": "https://www.gelonghui.com/p/7853783",
+          "rank": 1,
+          "heat": ""
+        }
+      ],
+      "all_titles": [
+        "ETF风向标|多只宽基ETF午后放量，中韩半导体ETF、科创半导体ETF、创业板ETF和科创50ETF成交额居前，沪深300ETF、科创50ETF、中证500ETF和国债ETF近5日“吸金”居前"
+      ]
+    }
+  ]
+}
